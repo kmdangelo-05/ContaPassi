@@ -1,0 +1,4 @@
+name: TestPlugin_Contapassi
+version: '1.0'
+main: me.titanet.kmdangelo.testPlugin_Contapassi.TestPlugin_Contapassi
+api-version: '1.21'
